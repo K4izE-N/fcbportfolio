@@ -1,0 +1,116 @@
+<!-- Shortcut key for comment is Ctrl + / -->
+<!-- This is a comment. -->
+
+<!-- Shortcut for html body is type html then press Tab key -->
+
+<!-- !DOCTYPE html - it actually informs our browser that the document
+type of this file is html.  -->
+<!DOCTYPE html>
+<!-- html - it actually tells that the code qqrapped inside are written in HTML -->
+<html>
+	<!-- head tag - usually contains elements that cannot be seen on the web page
+	and contains the cofiguration or information about our website. -->
+	<head>
+		<!-- This meta tag contains information that will be used for our webpage  -->
+		<meta charset="utf-8">
+		<!-- This meta tag is use for mobile responsiveness. -->
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+
+		<!-- title is use to set the name of the webpage. -->
+		<title>Iris | Web Developer Portfolio</title>
+
+		<!-- Google Font Links -->
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Roboto&display=swap" rel="stylesheet">
+
+		<!-- Bootstrap Classes Link: https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.css -->
+		<!-- Bootstrap Link from https://getbootstrap.com/-->
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+		<!-- Linking external CSS: -->
+		<link rel="stylesheet" type="text/css" href="./index.css">
+	</head>
+
+	<!-- body tag - contains the elements or components that will be visible in our webpage. -->
+	<body>
+		<!-- Div element is used to create a container in our webpage. It is also
+		used to group elements.  -->
+		<!-- class is an example of attribute. class Attribute is used to
+		identify our element. Example: The name of our div is container.-->
+			<!-- Attributes are additional properties taht we add to our
+			elements. -->
+
+		<div class="container-fluid"> <!-- -fluid -> it is a bootstrap class that maximizes the width of the screen -->
+			<!-- Section is also the same with div, they only differ in name.  -->
+			<section id="landing" class="text-center mt-5">
+				<!-- text-center -> a bootstrap class that centers the elements inside the section -->
+				<!-- mt-5 -> margin-top: 3rem !important Note: This is a bootstrap class that adds space at the top of the page before <h1>Full Stack Web Developer</h1> -->
+				<!-- Heading/Header element -->
+				<!-- h1 us used to create header elements -->
+				<!-- We have 6 types of headers -> sub headers h1 -> h6 -->
+				<h1>Full Stack Web Developer</h1>
+
+				<!-- Paragraph elements -->
+				<p>Hi! My name is <strong>Iris</strong> and I love building things from scratch.</p>
+
+				<!-- Adding image -->
+					<!-- img comes with an attribute: src -->
+						<!-- src attribute -> source, this is where we define the
+						url of the image that will be shown with the img tag. -->
+						<!-- ./ -> indicates that the image is on the same folder of the html file -->
+				<img src="./images/iris.jpg" id="profile">
+
+				<!-- This is a hyperlink -->
+					<!-- Anchors will allow us to add a link that will
+					redirect as to another page of our website or another website. -->
+						<!-- href attribute -> hypertext reference -> this
+						actually defines the destination we will be
+						redirecting -->
+				<a href="mailto:irisdelossantos9@gmail.com" class = "btn btn-success btn-lg mt-3">Let's work together!</a>
+				<!-- btn btn-success -> a bootstrap class that converts a link to a button element -->
+				<!-- btn-lg -> it makes the button larger -->
+				<!-- mt-3 -> it is a bootstrap class to add space at the top of the button, creating space between the image and the button -->
+
+			</section>
+		</div>
+
+		<!-- Footer element is used to contain our footers. -->
+		<footer class="fixed-bottom"> <!-- fixed-bottom -> a bootstrap class that fixed the footer at the bottom -->
+			<!-- target = "_blank", this is used so that when the hyperlink is clicked, a new tab will open. -->
+			<a href="https://zuitt.co/?referral=2402-org-ali" target="_blank">
+				<i class="fa-solid fa-globe"></i>
+			</a>
+
+			<a href="https://www.facebook.com/" target="_blank">
+				<i class="fa-brands fa-facebook"></i>
+			</a>
+
+			<a href="https://www.twitter.com/" target="_blank">
+				<i class="fa-brands fa-twitter"></i>
+			</a>
+
+			<a href="https://www.instagram.com/" target="_blank">
+				<i class="fa-brands fa-instagram"></i>
+			</a>
+
+			<a href="https://www.tiktok.com/" target="_blank">
+				<i class="fa-brands fa-tiktok"></i>
+			</a>
+
+			<a href="https://www.youtube.com/" target="_blank">
+				<i class="fa-brands fa-youtube"></i>
+			</a>
+		</footer>
+
+	<!-- FontAwesome -->
+	<!-- Font Awesome  Link: https://fontawesome.com/ -->
+	<script src="https://kit.fontawesome.com/2c77a0cfd6.js" crossorigin="anonymous"></script>
+
+	<!-- Bootstrap Script -->
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+
+
+	</body>
+</html>
